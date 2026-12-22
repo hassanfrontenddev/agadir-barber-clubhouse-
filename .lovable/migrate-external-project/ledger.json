@@ -1,0 +1,7 @@
+[
+  {"capability":"code","source":"Replit archive contained media only, no application code","outcome":"New site built from the supplied brief","status":"done","next_action":null},
+  {"capability":"media files","source":"2 photos, 3 videos in the archive","outcome":"Hosted as project assets and used in the site","status":"done","next_action":null},
+  {"capability":"schema, records, auth, storage, payments, schedules, webhooks","source":"none detected; brief asks for a frontend-only site","outcome":"not applicable","status":"n/a","next_action":null},
+  {"capability":"customer reviews content","source":"not supplied","outcome":"Rating and Google link shown, no review quotes","status":"pending","next_action":"User supplies real reviews"},
+  {"capability":"team content","source":"not supplied","outcome":"Team section shown without names or profiles","status":"pending","next_action":"User supplies barber names and photos"}
+]
